@@ -1,0 +1,83 @@
+.ventas-container {
+  width: 100%;
+  padding: 20px;
+}
+
+.ventas-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #0c0c36;
+}
+
+/* GRID */
+.ventas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.venta-card {
+  display: flex;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  gap: 15px;
+  transition: 0.2s;
+}
+
+.venta-card:hover {
+  transform: translateY(-3px);
+}
+
+/* IMAGEN */
+.venta-img-box {
+  width: 120px;
+  height: 120px;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.venta-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INFORMACIÓN */
+.venta-info {
+  flex: 1;
+}
+
+.venta-product {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0033aa;
+}
+
+.venta-precio {
+  margin-top: 8px;
+  font-size: 17px;
+  color: #157818;
+  font-weight: bold;
+}
+
+/* BOTÓN */
+.venta-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 9px;
+  background: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.venta-btn:hover {
+  background: #004fcc;
+}

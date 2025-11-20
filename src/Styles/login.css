@@ -1,0 +1,116 @@
+/* Fondo general */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background: #e9e6e7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Caja del login */
+.login-box {
+  text-align: center;
+  width: 380px;
+}
+
+/* Logo */
+.login-logo {
+  width: 420px;
+  margin-bottom: 10px;
+}
+
+.login-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.login-divider {
+  width: 85%;
+  margin: 10px auto 30px auto;
+  border: 1px solid #bfbcbc;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+/* INPUTS */
+.input-group {
+  background: white;
+  width: 100%;
+  height: 55px;
+  margin: 12px 0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding-left: 15px;
+  gap: 10px;
+  border: 1px solid #ddd;
+}
+
+.input-icon {
+  width: 18px;
+  opacity: 0.8;
+}
+
+.input-group input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+/* BOTÓN USUARIO */
+.btn-login {
+  width: 100%;
+  height: 50px;
+  margin-top: 20px;
+  background: #42bffc;
+  color: white;
+  border: none;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-login:hover {
+  background: #1bb8ff;
+}
+
+/* BOTÓN ADMIN */
+.btn-admin {
+  width: 100%;
+  height: 50px;
+  margin-top: 12px;
+  background: #2ab7ff;
+  color: white;
+  border: none;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-admin:hover {
+  background: #0aa5ff;
+}
+
+/* RECUPERA */
+.recover-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.recover-link {
+  color: #1ea3ff;
+  font-size: 14px;
+  text-decoration: none;
+}

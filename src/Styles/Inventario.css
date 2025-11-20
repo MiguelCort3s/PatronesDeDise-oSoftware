@@ -1,0 +1,72 @@
+.inventario-container {
+  padding: 20px;
+  color: #1b2f42;
+}
+
+.titulo {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.producto-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  border: 2px solid #e8e8e8;
+  transition: 0.25s;
+}
+
+.producto-card:hover {
+  transform: scale(1.03);
+  border-color: #164563;
+}
+
+/* IMG */
+.producto-img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+}
+
+/* NOMBRE */
+.producto-nombre {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* PRECIO */
+.producto-precio {
+  font-size: 20px;
+  font-weight: bold;
+  color: #164563;
+}
+
+/* BOTÓN */
+.btn-ver {
+  width: 100%;
+  margin-top: 10px;
+  background: #1b4c68;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-ver:hover {
+  background: #0f364d;
+}
